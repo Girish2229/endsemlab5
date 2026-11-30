@@ -1,11 +1,3 @@
-# endsemlab5
+# endsemlab5 - Develop Version
 
-Gitflow Lab 5 - Flask Application
-
-This project demonstrates Gitflow branching, feature development,
-merging, merge conflict creation and conflict resolution.
-
-## Technology
-- Python
-- Flask
-- Git and GitHub
+This is the develop branch version of the project.
