@@ -1,3 +1,5 @@
-# endsemlab5 - Feature Version
+# endsemlab5 - Final Develop Version
 
-This is the feature branch version of the project.
+The README merge conflict has been successfully resolved.
+
+This project demonstrates Gitflow and Flask.
